@@ -9,7 +9,7 @@ pragma solidity ^0.8.19;
  *         any modification to any field produces a completely different hash,
  *         immediately revealing fraud or data manipulation.
  *
- * @dev    Student 1 primary responsibility.
+ * @dev    Student 1 - 202204630 mohammudzakir makarani
  *         Key cryptographic mechanism: keccak256 hashing via abi.encodePacked.
  *         Access control: onlyAdmin, onlyFarmer, onlyBuyer, onlyExporter modifiers.
  *         Gas optimization: mappings for O(1) lookups, events for audit trail,

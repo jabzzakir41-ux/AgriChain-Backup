@@ -6,7 +6,7 @@ pragma solidity ^0.8.19;
  * @notice Holds buyer payments securely and releases them to farmers
  *         only after full verification by both buyer and exporter.
  *
- * @dev    Student 1 primary responsibility.
+ * @dev    Student 1 - 202204630 - mohammudzakir makarani
  *
  *         WHY ESCROW?
  *         Without escrow, farmers have no guarantee of payment after

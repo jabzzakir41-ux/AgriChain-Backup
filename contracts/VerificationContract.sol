@@ -7,7 +7,7 @@ pragma solidity ^0.8.19;
  *         A buyer must approve quality AND an exporter must confirm export
  *         readiness before a batch is considered fully verified.
  *
- * @dev    Student 1 primary responsibility.
+ * @dev    Student 1 - 202204630 - mohammudzakir makarani
  *
  *         WHY TWO-STAGE VERIFICATION?
  *         Single-party approval is vulnerable to collusion — a corrupt
